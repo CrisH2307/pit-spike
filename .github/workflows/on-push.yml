@@ -1,0 +1,8 @@
+name: on-push
+on: push
+permissions: {}
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "$GITHUB_REF"
