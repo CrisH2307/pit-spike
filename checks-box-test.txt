@@ -1,1 +1,2 @@
 Small file for the checks box test.
+Second line.
